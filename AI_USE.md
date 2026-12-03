@@ -28,4 +28,6 @@ Tool: Claude
 ## Other
 
 I also used AI to put me in the right direction when I did not know how
-to get an output I wanted or how to word the code.
+to get an output I wanted or how to word the code. Lastly, AI helped me
+with finding a way to make the game into a simple website using
+Shinyapps.
